@@ -1,0 +1,63 @@
+body{
+    padding: 0%;
+
+}
+
+.main{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    padding: 0%;
+}
+
+.inner{
+    width: 600px;
+    height: 300px;
+    background-color:white;
+    position: absolute;
+    margin-top: 200px;
+}
+
+.highlight{
+    color: orange;
+}
+
+.button{
+    margin-left: 250px;
+    color: orange;
+    width: 130px;
+    height: 35px;
+    border: 1px solid gray;
+}
+
+.content{
+    width: 70%;
+    background-color:white;
+    padding: 0%;
+}
+
+.side{
+    width: 30%;
+    height: 810px;
+    background-color: white;
+
+}
+
+.container{
+    display: flex;
+    gap: 0;
+}
+.head{
+    background-color:white;
+    width: 50%;
+    height: 50px;
+
+}
+
+.top{
+    background-color:white;
+    width: 50%;
+    height: 50px;
+    justify-items: end;
+}
+
